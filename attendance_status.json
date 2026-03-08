@@ -1,0 +1,32 @@
+{
+    "all_status": {
+        "Rupam": "A",
+        "Kakon Roy": "P",
+        "Tanij": "A",
+        "Zony Sarder": "A",
+        "Sojib": "A",
+        "Rasel Rana": "A",
+        "Sohan": "A",
+        "Bastob": "A",
+        "Mustak": "A",
+        "Murad": "A"
+    },
+    "daily_attendance": {
+        "2026-03-07": {
+            "Kakon Roy": "P"
+        }
+    },
+    "employees": [
+        "Bastob",
+        "Kakon Roy",
+        "Murad",
+        "Mustak",
+        "Rasel Rana",
+        "Rupam",
+        "Sohan",
+        "Sojib",
+        "Tanij",
+        "Zony Sarder"
+    ],
+    "last_updated": "2026-03-07T08:13:10.014419"
+}
